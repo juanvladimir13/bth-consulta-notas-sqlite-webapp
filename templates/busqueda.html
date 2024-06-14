@@ -1,0 +1,29 @@
+<header>
+  <p>DESARROLLADO POR<br>SISTEMAS<br>INFORMATICOS</p>
+  <img src="/public/img/escudo-informatica.png" alt="" srcset="" id="escudo-informatica">
+</header>
+
+<main class="background-escudo">
+  <p id="empresa">BTH SAN JULIAN</p>
+  <h1>SISTEMA DE<br>NOTAS</h1>
+
+  <form action="/notas" method="post">
+    <div id="input">
+      <label class="form-label">ESPECIALIDAD:</label>
+      <select name="especialidad" class="form-select" id="especialidad" required>
+        <option value="SISTEMAS INFORMÁTICOS">SISTEMAS INFORMÁTICOS</option>
+        <option value="CONSTRUCCIÓN CIVIL">CONSTRUCCIÓN CIVIL</option>
+        <option value="CONTADURÍA GENERAL">CONTADURÍA GENERAL</option>
+        <option value="ELECTRÓNICA">ELECTRÓNICA</option>
+        <option value="GASTRONOMÍA">GASTRONOMÍA</option>
+        <option value="MECÁNICA AUTOMOTRIZ">MECÁNICA AUTOMOTRIZ</option>
+        <option value="TEXTILES Y CONFECCIONES">TEXTILES Y CONFECCIONES</option>
+      </select>
+      <label class="form-label">REGISTRO:</label>
+      <input type="number" name="registro" id="registro" required>
+    </div>
+    <div id="button">
+      <button type="submit">BUSCAR</button>
+    </div>
+  </form>
+</main>

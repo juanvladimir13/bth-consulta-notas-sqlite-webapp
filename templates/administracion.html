@@ -1,0 +1,111 @@
+<div class="container">
+  <form action="/administracion" method="post" id="frm" autocomplete="off">
+    <div class="row mt-3">
+      <div class="col-md-2 col-lg-2">
+        <div>
+          <label for="token" class="form-label">Token</label>
+          <input type="password" name="token" class="form-control" id="token" value="<?= $token ?? '' ?>" required>
+        </div>
+      </div>
+
+      <div class="col-md-5">
+        <div>
+          <label for="ue" class="form-label">Unidad Educativa</label>
+          <select name="ue" class="form-select" id="ue" required>
+            <option value="12 DE ABRIL"
+            <?= $ue =='12 DE ABRIL' ? 'selected': '' ?>>12 DE ABRIL</option>
+            <option value="27 DE ABRIL"
+            <?= $ue =='27 DE ABRIL' ? 'selected': '' ?>>27 DE ABRIL</option>
+            <option value="CNL. CIRO MEALLA"
+            <?= $ue =='CNL. CIRO MEALLA' ? 'selected': '' ?>>CNL. CIRO MEALLA</option>
+            <option value="DARIO MAYSER"
+            <?= $ue =='DARIO MAYSER' ? 'selected': '' ?>>DARIO MAYSER</option>
+            <option value="EL PROGRESO"
+            <?= $ue =='EL PROGRESO' ? 'selected': '' ?>>EL PROGRESO</option>
+            <option value="ELIZARDO PÉREZ"
+            <?= $ue =='ELIZARDO PÉREZ' ? 'selected': '' ?>>ELIZARDO PÉREZ</option>
+            <option value="ENRIQUE DE OSSO III"
+            <?= $ue =='ENRIQUE DE OSSO III' ? 'selected': '' ?>>ENRIQUE DE OSSO III</option>
+            <option value="GREGORIO LÓPEZ M."
+            <?= $ue =='GREGORIO LÓPEZ M.' ? 'selected': '' ?>>GREGORIO LÓPEZ M.</option>
+            <option value="GUILLERMO JORDÁN"
+            <?= $ue =='GUILLERMO JORDÁN' ? 'selected': '' ?>>GUILLERMO JORDÁN</option>
+            <option value="JOSE DAVID BERRIOS"
+            <?= $ue =='JOSE DAVID BERRIOS' ? 'selected': '' ?>>JOSE DAVID BERRIOS</option>
+            <option value="JUAN CARLOS BARRIENTOS PÉREZ"
+            <?= $ue =='JUAN CARLOS BARRIENTOS PÉREZ' ? 'selected': '' ?>>JUAN CARLOS BARRIENTOS PÉREZ</option>
+            <option value="PATUJÚ"
+            <?= $ue =='PATUJÚ' ? 'selected': '' ?>>PATUJÚ</option>
+            <option value="SANTA CLARA"
+            <?= $ue =='SANTA CLARA' ? 'selected': '' ?>>SANTA CLARA</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div>
+          <label for="curso" class="form-label">Curso</label>
+          <select name="curso" class="form-select" aria-label="Default select example" id="curso" required>
+            <option value="CUARTO" <?= $curso =='CUARTO' ? 'selected': '' ?>>CUARTO</option>
+            <option value="QUINTO" <?= $curso =='QUINTO' ? 'selected': '' ?>>QUINTO</option>
+            <option value="SEXTO" <?= $curso =='SEXTO' ? 'selected': '' ?>>SEXTO</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="col-md-2">
+        <div>
+          <label for="paralelo" class="form-label">Paralelo</label>
+          <select class="form-select" name="paralelo" id="paralelo" aria-label="Default select example" required>
+            <option value="A"
+            <?= $paralelo =='A' ? 'selected': '' ?>>A</option>
+            <option value="B"
+            <?= $paralelo =='B' ? 'selected': '' ?>>B</option>
+            <option value="C"
+            <?= $paralelo =='C' ? 'selected': '' ?>>C</option>
+            <option value="D"
+            <?= $paralelo =='D' ? 'selected': '' ?>>D</option>
+            <option value="E"
+            <?= $paralelo =='E' ? 'selected': '' ?>>E</option>
+            <option value="TODOS" <?= $paralelo =='TODOS' ? 'selected': '' ?>>TODOS</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="mt-3 d-flex justify-content-center">
+      <button type="submit" id="btnLoading" class="btn btn-primary px-5" <?= $btnLoad ? 'disabled': '' ?>>
+        <?php if ($btnLoad): ?>
+        <span class="spinner-border spinner-border-sm"></span>
+        <span role="status">Cargando...</span>
+        <?php endif; ?>
+
+        <?php if (!$btnLoad): ?>
+          Cargar
+        <?php endif; ?>
+      </button>
+    </div>
+  </form>
+</div>
+
+<?php if ($error): ?>
+<div class="row mt-3">
+  <div class="col-sm-12 col-md-10 offset-md-1 col-lg-6 offset-lg-3">
+    <div class="alert alert-danger text-center" role="alert">
+      Revice que sus datos sean los correctos 😎<br>
+      NO intente acceder a informacion que no le corresponde 😂
+    </div>
+  </div>
+</div>
+<?php endif; ?>
+
+<div class="container-fluid mt-3 mt-md-0">
+  <div class="row">
+    <div class="col-12">
+      <?php if ($estudiantes && $docentes): ?>
+      <?php include './templates/table_ue_curso_paralelo.html' ?>
+      <?php endif; ?>
+    </div>
+  </div>
+</div>

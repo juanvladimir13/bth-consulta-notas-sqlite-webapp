@@ -1,0 +1,77 @@
+<table id="example" class="table display compact" style="width:100%">
+  <thead>
+  <tr>
+    <th colspan="9"></th>
+  </tr>
+  <tr>
+    <th colspan="9" class="text-center">
+      CENTRALIZADOR DE NOTAS MÓDULO TECNOLÓGICO PRODUCTIVO "BTH SAN JULIÁN"
+    </th>
+  </tr>
+  <tr>
+    <th colspan="9"></th>
+  </tr>
+  <tr>
+    <th width="45%">APELLIDOS Y NOMBRES</th>
+    <th width="20%">ESPECIALIDAD</th>
+    <th width="5%">PAR BTH</th>
+    <th width="5%">SER</th>
+    <th width="5%">SABER</th>
+    <th width="5%">HACER</th>
+    <th width="5%">DECIDIR</th>
+    <th width="5%">AEVA</th>
+    <th width="5%">PROM</th>
+  </tr>
+  </thead>
+  <tbody>
+  <?php foreach ($estudiantes as $estudiante): ?>
+  <tr>
+    <td><?= $estudiante['apellidos_nombres'] ?></td>
+    <td><?= $estudiante['especialidad'] ?></td>
+    <td><?= $estudiante['paralelo'] ?></td>
+    <td><?= $estudiante['ser'] == 0 ? '': $estudiante['ser'] ?></td>
+    <td><?= $estudiante['saber'] == 0 ? '': $estudiante['saber'] ?></td>
+    <td><?= $estudiante['hacer'] == 0 ? '': $estudiante['hacer'] ?></td>
+    <td><?= $estudiante['decidir'] == 0 ? '': $estudiante['decidir'] ?></td>
+    <td><?= $estudiante['autoevaluacion'] == 0 ? '': $estudiante['autoevaluacion'] ?></td>
+    <td><?= $estudiante['promedio'] == 0 ? '': $estudiante['promedio'] ?></td>
+  </tr>
+  <?php endforeach; ?>
+  <tfoot>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><strong>Prof. Encargados:</strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <?php foreach ($docentes as $docente): ?>
+  <tr>
+    <td colspan="2" class="text-start"><?= $docente ?></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <?php endforeach; ?>
+  </tfoot>
+  </tbody>
+</table>

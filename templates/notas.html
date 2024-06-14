@@ -1,0 +1,47 @@
+<header>
+  <p>BACHILLERATO TECNICO<br>HUMANISTICO SAN JULIAN</p>
+  <img src="/public/img/escudo-bth.png" alt="" srcset="" id="escudo-bth-logo">
+</header>
+<main>
+  <div class="data">
+    <label class="form-label" style="margin-top: 15px;">DATOS DEL ESTUDIANTE</label>
+    <div id="estudiante">
+      <p>
+        <span class="title">APELLIDOS Y NOMBRES:</span>
+        <span class="value-estudiante"><?= $row['apellidos_nombres'] ?? '' ?></span>
+      </p>
+      <p>
+        <span class="title">CURSO:</span>
+        <span><?= $row['curso'] ?? '' ?> <?= $row['paralelo'] ?? '' ?></span>
+      </p>
+      <p>
+        <span class="title">ESPECIALIDAD:</span>
+        <span><?= $row['especialidad'] ?? '' ?></span>
+      </p>
+      <p>
+        <span class="title">REGISTRO:</span>
+        <span><?= $row['registro'] ?? '' ?></span>
+      </p>
+    </div>
+  </div>
+
+  <h1>NOTA</h1>
+
+  <div id="trimestre">
+    <a href="#" class="badge active">1ER TRIM</a>
+    <a href="#" class="badge">2DO TRIM</a>
+    <a href="#" class="badge">3ER TRIM</a>
+  </div>
+
+  <div id="nota">
+    <span class="table-head">ASPECTO</span><span class="table-head">PUNTAJE</span>
+    <span class="table-title">SER</span><span class="table-value"><?= $row['ser'] ?? '' ?></span>
+    <span class="table-title">SABER</span><span class="table-value"><?= $row['saber'] ?? '' ?></span>
+    <span class="table-title">HACER</span><span class="table-value"><?= $row['hacer'] ?? '' ?></span>
+    <span class="table-title">DECIDIR</span><span class="table-value"><?= $row['decidir'] ?? '' ?></span>
+    <span class="table-title">AUTOEVALUACION</span><span class="table-value"><?= $row['autoevaluacion'] ?? '' ?></span>
+    <span class="table-footer">PROMEDIO</span><span class="table-value"><?= $row['promedio'] ?? '' ?></span>
+  </div>
+
+  <p id="estado"><?= $row['promedio'] > 50 ? 'APROBAD@' : 'REPROVAD@' ?></p>
+</main>

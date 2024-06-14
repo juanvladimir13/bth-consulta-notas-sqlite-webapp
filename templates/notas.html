@@ -1,6 +1,6 @@
 <header>
   <p>BACHILLERATO TECNICO<br>HUMANISTICO SAN JULIAN</p>
-  <img src="/public/img/escudo-bth.png" alt="" srcset="" id="escudo-bth-logo">
+  <img src="/public/img/escudo-bth.png" loading="lazy" alt="" srcset="" id="escudo-bth-logo">
 </header>
 <main>
   <div class="data">
@@ -43,5 +43,5 @@
     <span class="table-footer">PROMEDIO</span><span class="table-value"><?= $row['promedio'] ?? '' ?></span>
   </div>
 
-  <p id="estado"><?= $row['promedio'] > 50 ? 'APROBAD@' : 'REPROVAD@' ?></p>
+  <p id="estado"><?= $row['promedio'] > 50 ? 'APROBADO' : 'REPROVADO' ?></p>
 </main>

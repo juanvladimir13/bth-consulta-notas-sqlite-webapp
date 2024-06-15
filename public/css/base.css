@@ -1,3 +1,31 @@
+@font-face {
+  font-family: 'agbalumo';
+  src: url('../fonts/Agbalumo/Agbalumo-Regular.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'alexandria';
+  src: url('../fonts/Alexandria/Alexandria-VariableFont_wght.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'angkor';
+  src: url('../fonts/Angkor/Angkor-Regular.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'bevan';
+  src: url('../fonts/Bevan/Bevan-Regular.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
 * {
   margin: 0px;
   padding: 0px;

@@ -1,4 +1,4 @@
-@font-face {
+/*@font-face {
   font-family: 'agbalumo';
   src: url('../fonts/Agbalumo/Agbalumo-Regular.ttf') format('truetype');
   font-weight: bold;
@@ -24,7 +24,7 @@
   src: url('../fonts/Bevan/Bevan-Regular.ttf') format('truetype');
   font-weight: bold;
   font-style: normal;
-}
+}*/
 
 * {
   margin: 0px;
@@ -124,16 +124,6 @@ header>p {
   font-size: 24px;
   font-weight: 400;
 }
-
-/*#escudo-bth {
-  max-width: 250px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  opacity: 0.3;
-  position: absolute;
-  z-index: -1;
-}*/
 
 h1 {
   -webkit-text-stroke: solid 1px #0c2b0c;

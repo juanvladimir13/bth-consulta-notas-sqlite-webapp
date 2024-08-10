@@ -43,5 +43,9 @@
     <span class="table-footer">PROMEDIO</span><span class="table-value"><?= $row['promedio'] ?? '' ?></span>
   </div>
 
-  <p id="estado"><?= ($row['promedio'] ?? 0) > 50 ? 'APROBADO' : 'REPROBADO' ?></p>
+  <?php if (isset($row['promedio'])): ?>
+    <p id="estado"><?= $row['promedio'] > 50 ? 'APROBADO' : 'REPROBADO' ?></p>
+  <?php else: ?>
+    <p id="estado">DATOS INCORRECTOS</p>
+  <?php endif; ?>
 </main>

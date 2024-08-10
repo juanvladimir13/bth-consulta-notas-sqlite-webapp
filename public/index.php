@@ -5,7 +5,7 @@
  * @link https://github.com/juanvladimir13
  */
 
-require './vendor/autoload.php';
+require '../vendor/autoload.php';
 
 use App\Controllers\CCentralizador;
 
